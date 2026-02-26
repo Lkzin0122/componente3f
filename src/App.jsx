@@ -1,3 +1,4 @@
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Botao from "./componentes/Botao"
 import Caixa from "./componentes/Caixa"
 import Etiqueta from "./componentes/Etiqueta"
@@ -13,6 +14,7 @@ const App = ()=> {
       <Etiqueta />
       <Caixa />
       <Botao /> 
+      <SpeedInsights />
     </>
     
   )
